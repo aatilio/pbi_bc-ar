@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/img/logo_unsa.png" alt="UNSA" width="120">
+</p>
+
 # Relación dinámica entre la balanza comercial y el PBI de Argentina, 2004–2026
 
 **Universidad Nacional de San Agustín de Arequipa — Facultad de Economía**
@@ -151,14 +155,22 @@ hipotético-deductivo y cuantitativo-econométrico.
 
 ### 4.1 Evolución de las series
 
-![Series en niveles](results/img/series_niveles_originales.png)
+**Figura 1.** Evolución del PBI, el comercio exterior, la balanza comercial y el tipo de cambio,
+2004–2026
+
+![Figura 1: indicadores macroeconómicos](docs/img/fig1_indicadores_macroeconomicos.png)
 
 El PBI muestra una tendencia creciente con caídas marcadas en 2009 y 2020. La balanza comercial
 pasa de superávit a déficit durante buena parte del periodo, con una mejora al final de la
 muestra. El tipo de cambio real desciende hasta aproximadamente 2016 y luego fluctúa alrededor
 del índice base 100.
 
-![Variables del modelo](results/img/series_modelo.png)
+**Figura 2.** Evolución de las variables transformadas
+
+![Figura 2: variables transformadas](docs/img/fig2_variables_transformadas.png)
+
+El $\ln(PBI)$ crece con caídas en 2009 y 2020, y la balanza comercial como porcentaje del PBI
+pasa de valores positivos a un déficit persistente durante gran parte de la muestra.
 
 **Estadísticos descriptivos (muestra de estimación, $n = 82$)**
 
@@ -231,6 +243,12 @@ largo plazo.
 
 ### 4.4 Estimación del VECM
 
+**Figura 3.** Dinámica de las variables transformadas en primeras diferencias
+
+![Figura 3: primeras diferencias](docs/img/fig3_primeras_diferencias.png)
+
+Con $p = 1$ el modelo no tiene rezagos adicionales en diferencias y se formula como:
+
 $$
 \Delta Y_t = \alpha\left(\beta' Y_{t-1} + c\right) + \Psi\, COVID_t + \varepsilon_t,
 \qquad
@@ -278,8 +296,6 @@ Errores estándar entre paréntesis. \*\*\* $p < 0.01$. Las constantes incluyen 
 constante de la relación de cointegración, por lo que no se interpretan como tasas de
 crecimiento.
 
-![Coeficientes de ajuste](results/img/coeficientes_ajuste_alpha.png)
-
 - **PBI:** no responde a los desequilibrios ($\alpha_1 = -0.0451$, $p = 0.337$); es
   **débilmente exógeno**.
 - **Balanza comercial:** **es la variable que corrige** ($\alpha_2 = -0.1354$, $p < 0.001$;
@@ -312,7 +328,12 @@ los valores extremos de 2020; esto no afecta la consistencia, pero exige cautela
 rezagos en diferencias, opera a través del término de corrección de errores y se interpreta como
 capacidad predictiva, no como causalidad estructural.
 
-![CUSUM](results/img/cusum_estabilidad_residuos.png)
+**Figura 4.** Prueba CUSUM de estabilidad de residuos
+
+![Figura 4: CUSUM](docs/img/fig4_cusum.png)
+
+Las tres ecuaciones permanecen dentro de las bandas críticas al 5% (p-valores CUSUM de 0.32,
+0.65 y 0.99), sin evidencia de inestabilidad en los parámetros.
 
 ### 4.6 Impulso-respuesta y descomposición de la varianza
 
@@ -321,14 +342,18 @@ estándar en la balanza comercial genera una respuesta del PBI **negativa, persi
 (≈ −0.5% al cuarto trimestre y ≈ −0.6% desde el octavo), con bandas de confianza al 95% que
 incluyen el cero en todo el horizonte.
 
-![IRF](results/img/irf_bc_pbi_sobre_pib.png)
+<p align="center">
+  <img src="results/img/irf_bc_pbi_sobre_pib.png" alt="IRF: respuesta de ln(PBI) a un shock en BC/PBI" width="420">
+</p>
 
 Los shocks comerciales explican apenas **1.3%** de la varianza del error de pronóstico del PBI a 4
 trimestres, **2.6%** a 8 y **3.4%** a 16; las innovaciones propias del PBI explican más del 96%.
 Estos resultados dependen del orden de identificación (se supone que el PBI no responde
 contemporáneamente a la balanza comercial).
 
-![FEVD](results/img/fevd_bc_pbi_sobre_pib.png)
+<p align="center">
+  <img src="results/img/fevd_bc_pbi_sobre_pib.png" alt="FEVD: aporte del shock de BC/PBI a la varianza del ln(PBI)" width="560">
+</p>
 
 ### 4.7 Evaluación fuera de muestra (2024-III a 2026-II)
 
@@ -345,7 +370,19 @@ anticipado. Para $BC/PBI$, el MAE implica un error medio de 2.3 p.p. del PBI; su
 interpretable porque la variable cruza el cero. La precisión predictiva es moderada: el modelo es
 útil sobre todo para analizar la relación de largo plazo, no como herramienta de pronóstico.
 
-![Pronóstico](results/img/panorama_completo_pronostico.png)
+**Figura 5.** Dinámica de corto plazo del VECM: variaciones observadas y proyección fuera de
+muestra (2004-I – 2026-II)
+
+![Figura 5: corto plazo y pronóstico](docs/img/fig5_corto_plazo_pronostico.png)
+
+**Figura 6.** Trayectoria de largo plazo del VECM: niveles observados, equilibrio de
+cointegración y proyección fuera de muestra (2004-I – 2026-II)
+
+![Figura 6: largo plazo y pronóstico](docs/img/fig6_largo_plazo_pronostico.png)
+
+En la Figura 6, la línea morada del panel (a) es el equilibrio de largo plazo implícito en el
+vector de cointegración, $\widehat{\ln(PBI)}_t = 11.9394 - 3.3005\,(BC/PBI)_t + 0.2933\,\ln(TC\ real)_t$;
+la zona sombreada marca el *holdout* y las líneas rojas punteadas, el pronóstico del VECM.
 
 ---
 
@@ -424,6 +461,8 @@ interpretable porque la variable cruza el cero. La precisión predictiva es mode
 | [`index.ipynb`](./index.ipynb) | Preparación de datos, pruebas, estimación del VECM, diagnósticos, IRF/FEVD y pronósticos. |
 | [`dt.csv`](./dt.csv) | Base de datos trimestral (INDEC y BCRA). |
 | [`results/`](./results/) | Tablas (CSV/TeX) y figuras generadas por el notebook. |
+| [`docs/img/`](./docs/img/) | Figuras del documento final del TIF usadas en este README. |
+| [`stt/`](./stt/) | Réplica del modelo en Stata (`index.do`). |
 | [`latex/informe.tex`](./latex/informe.tex) | Informe compilable en LaTeX. |
 | [`distribucion_trabajo_capitulos_III_IV.md`](./distribucion_trabajo_capitulos_III_IV.md) | División del trabajo de los capítulos III y IV entre los integrantes. |
 
