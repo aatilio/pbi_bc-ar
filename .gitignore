@@ -82,3 +82,14 @@ htmlcov/
 credentials.json
 secrets.json
 
+
+# Stata: logs y archivos temporales
+*.smcl
+*.stswp
+**/Resultados/Log/
+
+# Archivos temporales de Office
+~$*
+
+# Otro trabajo (TIF de energía), no pertenece a esta investigación
+Stata/

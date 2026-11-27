@@ -1,0 +1,10 @@
+prueba,estadistico,gl,p_valor
+"LM autocorrelación, rezago 1",16.175209755674643,9,0.06331168237793465
+"LM autocorrelación, rezago 2",5.18431390545468,9,0.8179541894685602
+"LM autocorrelación, rezago 3",14.44567806742019,9,0.10733137386900622
+"LM autocorrelación, rezago 4",5.153106471974896,9,0.8207624897536452
+Portmanteau (4 rezagos),31.746832571117636,33,0.5294204268337359
+Normalidad multivariada (Jarque-Bera),293.7442321018977,6,1.7906590184687248e-60
+Estabilidad: mayor módulo distinto de las raíces unitarias impuestas,0.5998599948824374,,
+Granger: BC/PBI no causa ln(PBI),0.5909858141868073,"(1, 216)",0.4428778932196565
+Granger: ln(PBI) no causa BC/PBI,6.459852579285876,"(1, 216)",0.01173509347517485

@@ -1,0 +1,7 @@
+variable,transformacion,estadistico_adf,p_valor_adf,rezagos,conclusion
+ln_pib,Nivel,-2.511974573953317,.32200152,4,No se rechaza raiz unitaria al 5%
+ln_pib,Primera diferencia,-4.376252240525428,.0023886168,4,Se rechaza raiz unitaria: I(0)
+bc_pbi,Nivel,-1.728020236350552,.73838943,4,No se rechaza raiz unitaria al 5%
+bc_pbi,Primera diferencia,-3.445772903411284,.045566034,4,Se rechaza raiz unitaria: I(0)
+ln_tc_real,Nivel,-1.734940722924904,.73525256,4,No se rechaza raiz unitaria al 5%
+ln_tc_real,Primera diferencia,-4.598829148891483,.0010357221,4,Se rechaza raiz unitaria: I(0)

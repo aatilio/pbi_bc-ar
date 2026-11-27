@@ -11,24 +11,24 @@ MUESTRA DE ENTRENAMIENTO: 82 observaciones; HOLDOUT: 8 observaciones
 
 
 ln_pib
-                    ADF_stat     ADF_p                                           ADF_lags KPSS_stat KPSS_p ZA_break_index        ZA_break_date
-nivel              -3.263165  0.072534                                                1.0  0.288354   0.01            NaN                  NaN
-primera_diferencia -8.416081       0.0                                                0.0  0.077834    0.1            NaN                  NaN
-ZA_nivel           -3.797481  0.637451  {'1%': -5.57556, '5%': -5.07332, '10%': -4.82668}       NaN    NaN              1  2004-06-30 00:00:00
+                    ADF_stat     ADF_p ADF_lags KPSS_stat KPSS_p ZA_crit_5 ZA_break_index        ZA_break_date
+nivel                -2.8783  0.169672      1.0  0.297194   0.01       NaN            NaN                  NaN
+primera_diferencia -8.181429       0.0      0.0  0.053439    0.1       NaN            NaN                  NaN
+ZA_nivel            -3.81879   0.62376        1       NaN    NaN  -5.07332             24  2010-03-31 00:00:00
 
 
 bc_pbi
-                    ADF_stat     ADF_p                                           ADF_lags KPSS_stat KPSS_p ZA_break_index        ZA_break_date
-nivel              -2.530647  0.312813                                                0.0  0.273411   0.01            NaN                  NaN
-primera_diferencia -6.629266       0.0                                                3.0  0.022952    0.1            NaN                  NaN
-ZA_nivel           -5.295365  0.025187  {'1%': -5.57556, '5%': -5.07332, '10%': -4.82668}       NaN    NaN              0  2004-03-31 00:00:00
+                    ADF_stat     ADF_p ADF_lags KPSS_stat KPSS_p ZA_crit_5 ZA_break_index        ZA_break_date
+nivel              -2.093076  0.549972      0.0   0.25127   0.01       NaN            NaN                  NaN
+primera_diferencia -3.652793   0.02566     12.0  0.032033    0.1       NaN            NaN                  NaN
+ZA_nivel           -5.030239  0.057516        0       NaN    NaN  -5.07332             58  2018-09-30 00:00:00
 
 
 ln_tc_real
-                    ADF_stat     ADF_p                                           ADF_lags KPSS_stat KPSS_p ZA_break_index        ZA_break_date
-nivel              -2.148257  0.518991                                                0.0  0.230974   0.01            NaN                  NaN
-primera_diferencia -6.415825       0.0                                                2.0  0.050089    0.1            NaN                  NaN
-ZA_nivel           -4.793345  0.109304  {'1%': -5.57556, '5%': -5.07332, '10%': -4.82668}       NaN    NaN              0  2004-03-31 00:00:00
+                    ADF_stat     ADF_p ADF_lags KPSS_stat KPSS_p ZA_crit_5 ZA_break_index        ZA_break_date
+nivel              -1.954163  0.626164      0.0  0.251393   0.01       NaN            NaN                  NaN
+primera_diferencia -8.135325       0.0      0.0  0.058707    0.1       NaN            NaN                  NaN
+ZA_nivel           -4.489151  0.217115        0       NaN    NaN  -5.07332             55  2017-12-31 00:00:00
 
 
 
@@ -36,9 +36,9 @@ ZA_nivel           -4.793345  0.109304  {'1%': -5.57556, '5%': -5.07332, '10%': 
 --------------------------------------------------------------------------------
 
   variable fecha_sugerida_Zivot_Andrews                                                                interpretacion
-    ln_pib                   2004-06-30 Diagnóstico de ruptura endógena; no implica por sí solo incorporar una dummy.
-    bc_pbi                   2004-03-31 Diagnóstico de ruptura endógena; no implica por sí solo incorporar una dummy.
-ln_tc_real                   2004-03-31 Diagnóstico de ruptura endógena; no implica por sí solo incorporar una dummy.
+    ln_pib                   2010-03-31 Diagnóstico de ruptura endógena; no implica por sí solo incorporar una dummy.
+    bc_pbi                   2018-09-30 Diagnóstico de ruptura endógena; no implica por sí solo incorporar una dummy.
+ln_tc_real                   2017-12-31 Diagnóstico de ruptura endógena; no implica por sí solo incorporar una dummy.
 
 
 

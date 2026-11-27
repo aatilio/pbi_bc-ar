@@ -1,0 +1,4 @@
+variable,alpha,beta,alpha_por_beta,lectura
+ln_pib,-0.045127551906812745,1.0,-0.045127551906812745,corrige el desequilibrio
+bc_pbi,-0.1354468838338,3.3005187342527957,-0.44704497758961903,corrige el desequilibrio
+ln_tc_real,-0.3137853501287331,-0.2932977092178201,0.09203252437886904,se aleja del equilibrio
